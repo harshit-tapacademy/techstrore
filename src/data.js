@@ -74,9 +74,7 @@ const products = [
     originalPrice: 26900,
     discount: "7% OFF",
     rating: 4.9,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Entertainment/Headphones%20and%20Earphones/Images/262421_0_m9v5hx.png",
-    isBestSeller: true,
+    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/301165_0_rmd0hf.png?tr=w-400",    isBestSeller: true,
     brand: "Apple",
   },
   {
@@ -86,9 +84,7 @@ const products = [
     originalPrice: 199990,
     discount: "12% OFF",
     rating: 4.6,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Large%20Appliances/Television/Images/307073_0_z5awov.png",
-    isBestSeller: false,
+    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Entertainment/Television/Images/315370_0_m2julo.png?tr=w-400",    isBestSeller: false,
     brand: "Samsung",
   },
   {
@@ -99,8 +95,7 @@ const products = [
     discount: "8% OFF",
     rating: 4.9,
     image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Gaming/Gaming%20Consoles/Images/227554_0_h0xcei.png",
-    isBestSeller: true,
+"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20and%20iPads/Images/305985_0_PrlpyhdYd.png?updatedAt=1762776825006?tr=w-400",    isBestSeller: true,
     brand: "Sony",
   },
   {
@@ -111,8 +106,7 @@ const products = [
     discount: "10% OFF",
     rating: 4.8,
     image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Wearables/Smartwatches/Images/301073_0_cpxwz2.png",
-    isBestSeller: false,
+"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/317516_0_D4_wyuvxYG.png?updatedAt=1757600981868?tr=w-400",    isBestSeller: false,
     brand: "Apple",
   },
   {
@@ -123,8 +117,7 @@ const products = [
     discount: "14% OFF",
     rating: 4.5,
     image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Wearables/Smartwatches/Images/300656_0_vcxnee.png",
-    isBestSeller: false,
+"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/316946_0_fmSmQ2JHk.png?updatedAt=1763650370270?tr=w-400",    isBestSeller: false,
     brand: "Samsung",
   },
   {
@@ -139,66 +132,7 @@ const products = [
     isBestSeller: true,
     brand: "Sony",
   },
-  {
-    id: 12,
-    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
-    price: 242990,
-    originalPrice: 269990,
-    discount: "10% OFF",
-    rating: 4.9,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
-    isBestSeller: true,
-    brand: "Sony",
-  },
-  {
-    id: 12,
-    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
-    price: 242990,
-    originalPrice: 269990,
-    discount: "10% OFF",
-    rating: 4.9,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
-    isBestSeller: true,
-    brand: "Sony",
-  },
-  {
-    id: 12,
-    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
-    price: 242990,
-    originalPrice: 269990,
-    discount: "10% OFF",
-    rating: 4.9,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
-    isBestSeller: true,
-    brand: "Sony",
-  },
-  {
-    id: 12,
-    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
-    price: 242990,
-    originalPrice: 269990,
-    discount: "10% OFF",
-    rating: 4.9,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
-    isBestSeller: true,
-    brand: "Sony",
-  },
-  {
-    id: 12,
-    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
-    price: 242990,
-    originalPrice: 269990,
-    discount: "10% OFF",
-    rating: 4.9,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
-    isBestSeller: true,
-    brand: "Sony",
-  },
+  
 ];
 
 export default products;
