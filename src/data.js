@@ -6,8 +6,7 @@ const products = [
     originalPrice: 199999,
     discount: "15% OFF",
     rating: 5.0,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Desktops/Images/311754_0_p4etiv.png",
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Desktops/Images/311754_0_p4etiv.png",
     isBestSeller: true,
     brand: "Apple",
   },
@@ -18,8 +17,7 @@ const products = [
     originalPrice: 100000,
     discount: "10% OFF",
     rating: 4.8,
-    image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/317417_0_7ISiBcc4Y.png?updatedAt=1757529273198",
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/317417_0_7ISiBcc4Y.png?updatedAt=1757529273198",
     isBestSeller: true,
     brand: "Apple",
   },
@@ -30,8 +28,7 @@ const products = [
     originalPrice: 120000,
     discount: "8% OFF",
     rating: 4.9,
-    image:
-      "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/313337_0_fabi1f.png",
+    image: "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/313337_0_fabi1f.png",
     isBestSeller: true,
     brand: "Samsung",
   },
@@ -42,7 +39,7 @@ const products = [
     originalPrice: 229999,
     discount: "13% OFF",
     rating: 4.9,
-    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/302731_hnoewu.png?tr=w-400",
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/302731_hnoewu.png?tr=w-400",
     isBestSeller: true,
     brand: "Apple",
   },
@@ -53,7 +50,7 @@ const products = [
     originalPrice: 124999,
     discount: "12% OFF",
     rating: 4.7,
-    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20and%20iPads/Images/275409_0_jqh8ia.png?tr=w-400",
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20and%20iPads/Images/275409_0_jqh8ia.png?tr=w-400",
     isBestSeller: false,
     brand: "Samsung",
   },
@@ -64,7 +61,8 @@ const products = [
     originalPrice: 34990,
     discount: "14% OFF",
     rating: 4.8,
-    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Headphones%20And%20Earphones/Images/319023_0_FBVNN-hQOV.png?updatedAt=1758793608627?tr=w-400",    isBestSeller: true,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Headphones%20And%20Earphones/Images/319023_0_FBVNN-hQOV.png?updatedAt=1758793608627",
+    isBestSeller: true,
     brand: "Sony",
   },
   {
@@ -74,7 +72,8 @@ const products = [
     originalPrice: 26900,
     discount: "7% OFF",
     rating: 4.9,
-    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/301165_0_rmd0hf.png?tr=w-400",    isBestSeller: true,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/301165_0_rmd0hf.png?tr=w-400",
+    isBestSeller: true,
     brand: "Apple",
   },
   {
@@ -84,7 +83,8 @@ const products = [
     originalPrice: 199990,
     discount: "12% OFF",
     rating: 4.6,
-    image:"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Entertainment/Television/Images/315370_0_m2julo.png?tr=w-400",    isBestSeller: false,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Entertainment/Television/Images/315370_0_m2julo.png?tr=w-400",
+    isBestSeller: false,
     brand: "Samsung",
   },
   {
@@ -94,8 +94,8 @@ const products = [
     originalPrice: 59990,
     discount: "8% OFF",
     rating: 4.9,
-    image:
-"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20and%20iPads/Images/305985_0_PrlpyhdYd.png?updatedAt=1762776825006?tr=w-400",    isBestSeller: true,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20and%20iPads/Images/305985_0_PrlpyhdYd.png?updatedAt=1762776825006",
+    isBestSeller: true,
     brand: "Sony",
   },
   {
@@ -105,8 +105,8 @@ const products = [
     originalPrice: 99900,
     discount: "10% OFF",
     rating: 4.8,
-    image:
-"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/317516_0_D4_wyuvxYG.png?updatedAt=1757600981868?tr=w-400",    isBestSeller: false,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/317516_0_D4_wyuvxYG.png?updatedAt=1757600981868",
+    isBestSeller: false,
     brand: "Apple",
   },
   {
@@ -116,8 +116,8 @@ const products = [
     originalPrice: 41999,
     discount: "14% OFF",
     rating: 4.5,
-    image:
-"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/316946_0_fmSmQ2JHk.png?updatedAt=1763650370270?tr=w-400",    isBestSeller: false,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/316946_0_fmSmQ2JHk.png?updatedAt=1763650370270",
+    isBestSeller: false,
     brand: "Samsung",
   },
   {
@@ -126,9 +126,9 @@ const products = [
     price: 242990,
     originalPrice: 269990,
     discount: "10% OFF",
-    rating: 3.9,
-    image:
-"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Imaging/Camera%20and%20Camcorders/Images/303425_0_Xo4POLg9J.png?updatedAt=1754895228816?tr=w-400",    isBestSeller: true,
+    rating: 4.9,
+    image: "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Imaging/Camera%20and%20Camcorders/Images/303425_0_Xo4POLg9J.png?updatedAt=1754895228816",
+    isBestSeller: true,
     brand: "Sony",
   },
 ];
