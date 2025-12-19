@@ -126,13 +126,11 @@ const products = [
     price: 242990,
     originalPrice: 269990,
     discount: "10% OFF",
-    rating: 4.9,
+    rating: 3.9,
     image:
-      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
-    isBestSeller: true,
+"https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Imaging/Camera%20and%20Camcorders/Images/303425_0_Xo4POLg9J.png?updatedAt=1754895228816?tr=w-400",    isBestSeller: true,
     brand: "Sony",
   },
-  
 ];
 
 export default products;
