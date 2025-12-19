@@ -139,6 +139,66 @@ const products = [
     isBestSeller: true,
     brand: "Sony",
   },
+  {
+    id: 12,
+    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
+    price: 242990,
+    originalPrice: 269990,
+    discount: "10% OFF",
+    rating: 4.9,
+    image:
+      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
+    isBestSeller: true,
+    brand: "Sony",
+  },
+  {
+    id: 12,
+    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
+    price: 242990,
+    originalPrice: 269990,
+    discount: "10% OFF",
+    rating: 4.9,
+    image:
+      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
+    isBestSeller: true,
+    brand: "Sony",
+  },
+  {
+    id: 12,
+    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
+    price: 242990,
+    originalPrice: 269990,
+    discount: "10% OFF",
+    rating: 4.9,
+    image:
+      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
+    isBestSeller: true,
+    brand: "Sony",
+  },
+  {
+    id: 12,
+    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
+    price: 242990,
+    originalPrice: 269990,
+    discount: "10% OFF",
+    rating: 4.9,
+    image:
+      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
+    isBestSeller: true,
+    brand: "Sony",
+  },
+  {
+    id: 12,
+    name: "Sony Alpha 7 IV Full Frame Mirrorless Camera",
+    price: 242990,
+    originalPrice: 269990,
+    discount: "10% OFF",
+    rating: 4.9,
+    image:
+      "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Cameras%20and%20Drones/DSLR%20and%20Mirrorless%20Cameras/Images/248201_0_b5s2yk.png",
+    isBestSeller: true,
+    brand: "Sony",
+  },
 ];
 
 export default products;
